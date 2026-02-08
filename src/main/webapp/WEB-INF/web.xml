@@ -1,0 +1,243 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://java.sun.com/xml/ns/javaee" xsi:schemaLocation="http://java.sun.com/xml/ns/javaee http://java.sun.com/xml/ns/javaee/web-app_3_0.xsd" id="WebApp_ID" version="3.0">
+  <display-name>second-web-application</display-name>
+  <welcome-file-list>
+    <welcome-file>index.html</welcome-file>
+    <welcome-file>index.jsp</welcome-file>
+    <welcome-file>index.htm</welcome-file>
+    <welcome-file>default.html</welcome-file>
+    <welcome-file>default.jsp</welcome-file>
+    <welcome-file>default.htm</welcome-file>
+  </welcome-file-list>
+  
+  
+  <context-param>
+  	<param-name>lang_1</param-name>
+  	<param-value>C Language</param-value>
+  </context-param>
+  <context-param>	
+  	<param-name>lang_2</param-name>
+  	<param-value>C++ Language</param-value>
+  </context-param>
+  <context-param>
+  	<param-name>lang_3</param-name>
+  	<param-value>Core_Java</param-value>
+  </context-param>  	
+  <context-param>
+  	<param-name>lang_4</param-name>
+  	<param-value>Python</param-value>
+  </context-param>  	
+  <context-param>
+  	<param-name>lang_5</param-name>
+  	<param-value>JSP_Servlet</param-value>
+  </context-param>
+  
+  
+  <servlet>
+  	<servlet-name>abc</servlet-name>
+  	<servlet-class>com.royal.controller.FirstServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>abc</servlet-name>
+  	<url-pattern>/xyz</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>slet</servlet-name>
+  	<servlet-class>com.royal.controller.SecondServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>slet</servlet-name>
+  	<url-pattern>/secondServlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>table</servlet-name>
+  	<servlet-class>com.royal.controller.Table</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>table</servlet-name>
+  	<url-pattern>/Table-of-num</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>life</servlet-name>
+  	<servlet-class>com.royal.controller.ServletLife</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>life</servlet-name>
+  	<url-pattern>/Servlet-Life</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>config</servlet-name>
+  	<servlet-class>com.royal.controller.servletConfig</servlet-class>
+  	
+  	<init-param>
+  		<param-name>USERNAME</param-name>
+  		<param-value>Rohit Sharma</param-value>
+  	</init-param>
+  	<init-param>
+  		<param-name>PASSWORD</param-name>
+  		<param-value>Hitman45</param-value>
+  	</init-param>
+  	<init-param>
+  		<param-name>TYPE</param-name>
+  		<param-value>Batsman</param-value>
+  	</init-param>
+  	<init-param>
+  		<param-name>STAT</param-name>
+  		<param-value>Opener</param-value>
+  	</init-param>
+  	
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>config</servlet-name>
+  	<url-pattern>/servlet-config</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>ServletContext</servlet-name>
+  	<servlet-class>com.royal.controller.servletContext</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>ServletContext</servlet-name>
+  	<url-pattern>/servletcontext</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>ServletNavigation</servlet-name>
+  	<servlet-class>com.royal.controller.servletNavigation</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>ServletNavigation</servlet-name>
+  	<url-pattern>/servletnavigation</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>DemoServlet</servlet-name>
+  	<servlet-class>com.royal.controller.demoServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>DemoServlet</servlet-name>
+  	<url-pattern>/demoservlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>loginServlet</servlet-name>
+  	<servlet-class>com.royal.controller.loginServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>loginServlet</servlet-name>
+  	<url-pattern>/loginservlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>studentRegistration</servlet-name>
+  	<servlet-class>com.royal.controller.studentRegistration</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>studentRegistration</servlet-name>
+  	<url-pattern>/studentregistration</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>thirdServlet</servlet-name>
+  	<servlet-class>com.royal.controller.ThirdServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>thirdServlet</servlet-name>
+  	<url-pattern>/thirdservlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>fourthServlet</servlet-name>
+  	<servlet-class>com.royal.controller.FourthServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>fourthServlet</servlet-name>
+  	<url-pattern>/fourthservlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>ListStudentServlet</servlet-name>
+  	<servlet-class>com.royal.controller.ListStudentServlet</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>ListStudentServlet</servlet-name>
+  	<url-pattern>/liststudentservlet</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>DeleteStudent</servlet-name>
+  	<servlet-class>com.royal.controller.DeleteStudent</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>DeleteStudent</servlet-name>
+  	<url-pattern>/deletestudent</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>EditStudent</servlet-name>
+  	<servlet-class>com.royal.controller.EditStudent</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>EditStudent</servlet-name>
+  	<url-pattern>/editstudent</url-pattern>
+  </servlet-mapping>
+  
+  
+  
+  <servlet>
+  	<servlet-name>UpdateStudent</servlet-name>
+  	<servlet-class>com.royal.controller.UpdateStudent</servlet-class>
+  </servlet>
+  
+  <servlet-mapping>
+  	<servlet-name>UpdateStudent</servlet-name>
+  	<url-pattern>/updatestudent</url-pattern>
+  </servlet-mapping>
+</web-app>
